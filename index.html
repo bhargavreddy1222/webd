@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Calculator</title>
+</head>
+<body class="min-h-screen bg-gray-200 flex items-center justify-center">
+
+  <div class="bg-yellow-100 border-2 border-gray-300 rounded-2xl p-6 w-72">
+
+    <label id="output" class="block text-4xl font-medium py-4 px-4 mb-4 text-gray-700 text-right border-2 border-gray-300 rounded-xl bg-gray-100 w-full">0</label>
+
+    <div class="grid grid-cols-4 gap-2">
+
+      <button id="1" class="bg-blue-500 hover:bg-blue-700 text-white font-bold text-xl py-4 rounded-lg">1</button>
+      <button id="2" class="bg-blue-500 hover:bg-blue-700 text-white font-bold text-xl py-4 rounded-lg">2</button>
+      <button id="3" class="bg-blue-500 hover:bg-blue-700 text-white font-bold text-xl py-4 rounded-lg">3</button>
+      <button id="addition" class="bg-green-500 hover:bg-green-700 text-white font-bold text-xl py-4 rounded-lg">+</button>
+
+      <button id="4" class="bg-blue-500 hover:bg-blue-700 text-white font-bold text-xl py-4 rounded-lg">4</button>
+      <button id="5" class="bg-blue-500 hover:bg-blue-700 text-white font-bold text-xl py-4 rounded-lg">5</button>
+      <button id="6" class="bg-blue-500 hover:bg-blue-700 text-white font-bold text-xl py-4 rounded-lg">6</button>
+      <button id="subtraction" class="bg-green-500 hover:bg-green-700 text-white font-bold text-xl py-4 rounded-lg">-</button>
+
+      <button id="7" class="bg-blue-500 hover:bg-blue-700 text-white font-bold text-xl py-4 rounded-lg">7</button>
+      <button id="8" class="bg-blue-500 hover:bg-blue-700 text-white font-bold text-xl py-4 rounded-lg">8</button>
+      <button id="9" class="bg-blue-500 hover:bg-blue-700 text-white font-bold text-xl py-4 rounded-lg">9</button>
+      <button id="multiplication" class="bg-green-500 hover:bg-green-700 text-white font-bold text-xl py-4 rounded-lg">*</button>
+
+      <button id="equals" class="bg-yellow-500 hover:bg-yellow-700 text-white font-bold text-xl py-4 rounded-lg">=</button>
+      <button id="0" class="bg-blue-500 hover:bg-blue-700 text-white font-bold text-xl py-4 rounded-lg">0</button>
+      <button id="clear" class="bg-red-500 hover:bg-red-700 text-white font-bold text-lg py-4 rounded-lg">C</button>
+      <button id="division" class="bg-green-500 hover:bg-green-700 text-white font-bold text-xl py-4 rounded-lg">/</button>
+
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
